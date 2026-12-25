@@ -6,8 +6,8 @@ Encrypted on-device with **X25519 + ML-KEM-768**, **ML-DSA-65**, **Argon2id**, a
 
 ## Download
 
-- **Latest Signed Release APK:** [`releases/pqvault-release.apk`](releases/pqvault-release.apk) (`7.8 MB`, Android 10+ / API 29+)
-- **APK SHA-256:** `c18fa4021c2d61b8c8dbd48c372c93d44bc17d9f59896401643a51c1d7f6332f`
+- **Latest Signed Release APK:** [`releases/pqvault-release.apk`](releases/pqvault-release.apk) (`8.0 MB`, Android 10+ / API 29+)
+- **APK SHA-256:** `162a968bdcc19b81745754af03f5bef64d0ac360756a82170553efe254267c70`
 - **Signing Cert SHA-256:** `f00d7b79b496a7745a4ea64d94f99c596c1b5413a52f3f2d7dae88c4040ebfa2` (RSA-4096, APK Signature Scheme v3)
 - Verify checksums with [`releases/SHA256SUMS.txt`](releases/SHA256SUMS.txt).
 
@@ -34,5 +34,5 @@ Encrypted on-device with **X25519 + ML-KEM-768**, **ML-DSA-65**, **Argon2id**, a
 
 ```bash
 sha256sum pqvault-release.apk
-# Expected: c18fa4021c2d61b8c8dbd48c372c93d44bc17d9f59896401643a51c1d7f6332f
+# Expected: 162a968bdcc19b81745754af03f5bef64d0ac360756a82170553efe254267c70
 ```
